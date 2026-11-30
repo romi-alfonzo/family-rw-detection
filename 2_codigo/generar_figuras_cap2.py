@@ -22,7 +22,11 @@ de los Experimentos 1 y 2 (family-rw-detection/advanced_features.py), y se dibuj
 
 No usa archivos de NapierOne ni notas de rescate.
 
-Uso: python generar_figuras_cap2.py [carpeta_de_imagenes]
+Opción --titulo-en-todos (29-11-2026, para la diapositiva de la defensa, a pedido de Romina): el título del
+eje y, «Frecuencia relativa», va en los tres histogramas y no solo en el primero, porque cada uno tiene su
+propia escala. Sin la opción, la figura sale idéntica a la de la tesis (control: 0 píxeles distintos).
+
+Uso: python generar_figuras_cap2.py [carpeta_de_imagenes] [--titulo-en-todos]
 Salida por defecto: 1_documento/tesis_v4_en_preparacion/images/
 """
 import importlib.util
@@ -71,7 +75,7 @@ def coma(v, _=None):
     return f"{v:g}".replace(".", ",")
 
 
-def figura_histogramas(vers, carpeta):
+def figura_histogramas(vers, carpeta, titulo_en_todos=False):
     fig, ejes = plt.subplots(1, 3, figsize=(10.5, 2.9), sharey=False)
     for eje, (nombre, datos) in zip(ejes, vers):
         h, chi = entropia(datos), chi_cuadrado(datos)
@@ -85,7 +89,8 @@ def figura_histogramas(vers, carpeta):
         eje.tick_params(labelsize=8)
         eje.yaxis.set_major_formatter(FuncFormatter(coma))
         eje.spines[["top", "right"]].set_visible(False)
-    ejes[0].set_ylabel("Frecuencia relativa", fontsize=9)
+    for eje in ejes if titulo_en_todos else ejes[:1]:
+        eje.set_ylabel("Frecuencia relativa", fontsize=9)
     fig.tight_layout()
     salida = carpeta / "fig_mt_histogramas_bytes.png"
     fig.savefig(salida, dpi=300)
@@ -142,10 +147,12 @@ def figura_pi(vers, carpeta):
 
 
 def main():
-    carpeta = Path(sys.argv[1]) if len(sys.argv) > 1 else IMG
+    titulo_en_todos = "--titulo-en-todos" in sys.argv[1:]
+    posicionales = [a for a in sys.argv[1:] if a != "--titulo-en-todos"]
+    carpeta = Path(posicionales[0]) if posicionales else IMG
     carpeta.mkdir(parents=True, exist_ok=True)
     vers = versiones()
-    figura_histogramas(vers, carpeta)
+    figura_histogramas(vers, carpeta, titulo_en_todos)
     figura_pi(vers, carpeta)
 
 
