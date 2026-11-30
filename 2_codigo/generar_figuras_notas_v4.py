@@ -12,9 +12,15 @@ generar_figuras_notas_v4.py — Dos figuras del frente de notas para el capítul
 
 Colores validados con el validador de paleta (azul #2a6fb0, naranja #c8763c: contraste, croma y separación para
 daltonismo). Salida: 1_documento/tesis_v4_en_preparacion/images/
+
+Uso: python generar_figuras_notas_v4.py [carpeta_de_salida] [--eje-en-los-dos]
+Opción --eje-en-los-dos (30-11-2026, para la diapositiva de la defensa, a pedido de Romina): el panel (b) de la
+curva muestra también los valores y el título del eje y, que comparte con el (a). Sin la opción, las figuras salen
+idénticas a las de la tesis.
 """
 import csv
 import math
+import sys
 from collections import defaultdict
 from pathlib import Path
 
@@ -42,7 +48,7 @@ def estilo(eje):
     eje.set_axisbelow(True)
 
 
-def figura_familias():
+def figura_familias(carpeta=IMG):
     filas = list(csv.DictReader(open(RES / "resultados_protocolo_p2bal_149" / "p2bal_por_familia.csv", encoding="utf-8-sig")))
     filas.sort(key=lambda f: (float(f["P2bal_m6"]), float(f["P2bal_txt"])))
     fams = [f["familia"] for f in filas]
@@ -65,7 +71,7 @@ def figura_familias():
     estilo(eje)
     eje.legend(loc="lower right", fontsize=8, frameon=False)
     fig.tight_layout()
-    salida = IMG / "fig_f1_familias_cascada.png"
+    salida = carpeta / "fig_f1_familias_cascada.png"
     fig.savefig(salida, dpi=300)
     plt.close(fig)
     print("figura:", salida, "| familias:", len(fams))
@@ -78,7 +84,7 @@ def media_ic(valores):
     return m, 1.96 * sd / math.sqrt(n)
 
 
-def figura_curva():
+def figura_curva(carpeta=IMG, eje_en_los_dos=False):
     datos = defaultdict(list)
     for f in csv.DictReader(open(RES / "resultados_curva_149" / "b1_curva_por_repeticion.csv", encoding="utf-8")):
         if f["curva"] == "30fam":
@@ -113,14 +119,20 @@ def figura_curva():
         estilo(eje)
         eje.grid(axis="y", color="#e3e3e3", linewidth=0.6)
         eje.legend(fontsize=8, frameon=False, loc="lower right")
-    a.set_ylabel("Macro-F1 (media e IC 95 %)", fontsize=9)
+    for eje in (a, b) if eje_en_los_dos else (a,):
+        eje.set_ylabel("Macro-F1 (media e IC 95 %)", fontsize=9)
+        eje.tick_params(labelleft=True)
     fig.tight_layout()
-    salida = IMG / "fig_curva_plantillas.png"
+    salida = carpeta / "fig_curva_plantillas.png"
     fig.savefig(salida, dpi=300)
     plt.close(fig)
     print("figura:", salida)
 
 
 if __name__ == "__main__":
-    figura_familias()
-    figura_curva()
+    eje_en_los_dos = "--eje-en-los-dos" in sys.argv[1:]
+    posicionales = [x for x in sys.argv[1:] if x != "--eje-en-los-dos"]
+    carpeta = Path(posicionales[0]) if posicionales else IMG
+    carpeta.mkdir(parents=True, exist_ok=True)
+    figura_familias(carpeta)
+    figura_curva(carpeta, eje_en_los_dos)
