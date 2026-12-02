@@ -18,6 +18,8 @@ Opción --eje-en-los-dos (30-11-2026, para la diapositiva de la defensa, a pedid
 curva muestra también los valores y el título del eje y, que comparte con el (a).
 Opción --textos-defensa (30-11-2026, también a pedido de Romina, para que «se distinga lo que es cada gráfico»):
 títulos, leyendas y ejes x que dicen qué compara cada panel, y una entrada para la línea punteada.
+Opción --familias-apaisada (02-12-2026): genera solo fig_f1_familias_cascada_apaisada.png, el F1 por familia apaisado y
+con letra grande, para la diapositiva de la defensa.
 Sin opciones, las figuras salen idénticas a las de la tesis.
 """
 import csv
@@ -75,6 +77,41 @@ def figura_familias(carpeta=IMG):
     fig.tight_layout()
     salida = carpeta / "fig_f1_familias_cascada.png"
     fig.savefig(salida, dpi=300)
+    plt.close(fig)
+    print("figura:", salida, "| familias:", len(fams))
+
+
+def figura_familias_apaisada(carpeta=IMG):
+    """La misma figura del F1 por familia, apaisada y con letra grande, para la diapositiva de la defensa (02-12-2026,
+    Romina: «más grande pidieron, no se lee»): familias en el eje x, de mayor a menor F1 de la cascada."""
+    filas = list(csv.DictReader(open(RES / "resultados_protocolo_p2bal_149" / "p2bal_por_familia.csv", encoding="utf-8-sig")))
+    filas.sort(key=lambda f: (-float(f["P2bal_m6"]), -float(f["P2bal_txt"])))
+    fams = [f["familia"] for f in filas]
+    txt = [float(f["P2bal_txt"]) for f in filas]
+    cas = [float(f["P2bal_m6"]) for f in filas]
+    i = fams.index("CHIMERA")
+    assert (round(txt[i], 4), round(cas[i], 4)) == (0.2947, 0.8920)
+    fig, eje = plt.subplots(figsize=(16, 5.6))
+    x = range(len(fams))
+    for xi, a, b in zip(x, txt, cas):
+        eje.plot([xi, xi], [a, b], color="#bfbfbf", linewidth=3, zorder=1)
+    eje.scatter(x, txt, s=110, color=NARANJA, label="Texto solo", zorder=2, edgecolors="white", linewidths=1)
+    eje.scatter(x, cas, s=110, color=AZUL, label="Cascada", zorder=3, edgecolors="white", linewidths=1)
+    eje.set_xticks(list(x))
+    eje.set_xticklabels(fams, rotation=50, ha="right", rotation_mode="anchor", fontsize=15)
+    eje.set_ylim(-0.03, 1.05)
+    eje.set_xlim(-0.7, len(fams) - 0.3)
+    eje.yaxis.set_major_formatter(COMA)
+    eje.set_ylabel("F1 por familia\n(P2bal, 50 semillas)", fontsize=17)
+    eje.spines[["top", "right"]].set_visible(False)
+    eje.spines[["left", "bottom"]].set_color(GRIS)
+    eje.tick_params(axis="y", colors="#333333", labelsize=15)
+    eje.grid(axis="y", color="#e3e3e3", linewidth=0.8)
+    eje.set_axisbelow(True)
+    eje.legend(loc="lower left", fontsize=16, frameon=False, ncol=2)
+    fig.tight_layout()
+    salida = carpeta / "fig_f1_familias_cascada_apaisada.png"
+    fig.savefig(salida, dpi=150)
     plt.close(fig)
     print("figura:", salida, "| familias:", len(fams))
 
@@ -151,5 +188,8 @@ if __name__ == "__main__":
     posicionales = [x for x in sys.argv[1:] if not x.startswith("--")]
     carpeta = Path(posicionales[0]) if posicionales else IMG
     carpeta.mkdir(parents=True, exist_ok=True)
+    if "--familias-apaisada" in sys.argv[1:]:
+        figura_familias_apaisada(carpeta)
+        sys.exit(0)
     figura_familias(carpeta)
     figura_curva(carpeta, eje_en_los_dos, textos_defensa)
