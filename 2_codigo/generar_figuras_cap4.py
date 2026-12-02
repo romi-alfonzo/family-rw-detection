@@ -304,6 +304,53 @@ def fig_por_familia(f1, con_firma, solo_ext, sin_marca):
     print("  fig_f1_por_familia_bytes.png")
 
 
+def fig_por_familia_apaisada(f1, con_firma, solo_ext, sin_marca):
+    """La figura 2 en formato apaisado, para la diapositiva de la defensa (pedido de Romina, 02-12:
+    «el gráfico más grande, capaz en horizontal quede mejor»). Mismos datos, colores, orden y textos
+    que la de la tesis; cambian la orientación (columnas de mayor a menor, de izquierda a derecha) y el
+    tamaño de la letra. No reemplaza a fig_f1_por_familia_bytes.png."""
+    orden = list(reversed(sorted(f1, key=f1.get)))   # el mismo orden que la tesis, leída de arriba abajo
+    vals = [f1[k] for k in orden]
+
+    def color(fam):
+        if fam in con_firma:
+            return VERDE
+        if fam in sin_marca:
+            return ROJO
+        return NARANJA
+
+    fig, ax = plt.subplots(figsize=(13.0, 4.4))
+    x = list(range(len(orden)))
+    ax.bar(x, vals, color=[color(k) for k in orden], edgecolor="white", width=0.78)
+    ax.set_xticks(x, orden, fontsize=12.5, rotation=45, ha="right", rotation_mode="anchor")
+    # El valor va dentro de cada columna, en vertical: en horizontal, los treinta no entran sin pisarse.
+    for i, v in enumerate(vals):
+        ax.text(i, v - 0.03, f"{v:.2f}".replace(".", ","), ha="center", va="top", rotation=90,
+                fontsize=11.5, color="white", fontweight="bold")
+
+    ax.axhline(0.98, color=GRIS, ls=":", lw=1)
+    ax.set_xlim(-0.6, len(orden) - 0.4)
+    ax.set_ylim(0, 1.04)
+    ax.set_yticks([0, 0.2, 0.4, 0.6, 0.8, 1.0], ["0,0", "0,2", "0,4", "0,6", "0,8", "1,0"], fontsize=12)
+    ax.set_ylabel("F1 por familia\n(media de diez semillas)", fontsize=12.5)
+    ax.set_title("Las familias que dejan estructura en el archivo se identifican casi perfectamente; "
+                 "las que no, forman un grupo de confusión mutua", fontsize=14, pad=34)
+
+    from matplotlib.patches import Patch
+    ax.legend(handles=[
+        Patch(facecolor=VERDE, label=f"Con firma binaria en el Exp. 2b ({len(con_firma)})"),
+        Patch(facecolor=NARANJA, label=f"Solo extensión propia en el Exp. 2b ({len(solo_ext)})"),
+        Patch(facecolor=ROJO, label=f"Sin marca detectable en el Exp. 2b ({len(sin_marca)})"),
+    ], loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=3, fontsize=12.5, frameon=False,
+        handlelength=1.4, columnspacing=2.2)
+    ax.spines[["top", "right"]].set_visible(False)
+    ax.grid(axis="y", alpha=0.25, lw=0.6)
+    ax.set_axisbelow(True)
+    fig.tight_layout()
+    fig.savefig(IMG / "fig_f1_por_familia_bytes_apaisada.png", dpi=220)
+    print("  fig_f1_por_familia_bytes_apaisada.png")
+
+
 # ---------------------------------------------------------------- Figura 3
 def fig_simetria(notas_texto, notas_cascada, arch_contenido, arch_completo):
     """En cada frente, la señal del contenido sola y con los marcadores (notas) o la forma de la extensión
@@ -423,10 +470,17 @@ def fig_ablacion_extendida():
 
 if __name__ == "__main__":
     # Carpeta de salida opcional, para escribir directamente en images/ de la versión en preparación.
-    if len(sys.argv) > 1:
-        IMG = Path(sys.argv[1])
+    # Con --apaisada solo se genera la versión apaisada de la figura 2 (diapositiva de la defensa).
+    carpetas = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if carpetas:
+        IMG = Path(carpetas[0])
         IMG.mkdir(parents=True, exist_ok=True)
     print(f"Generando figuras en {IMG}")
+    if "--apaisada" in sys.argv[1:]:
+        con_firma, solo_ext, sin_marca, _ = leer_marcas_2b()
+        fig_por_familia_apaisada(leer_por_familia_2c(), con_firma, solo_ext, sin_marca)
+        print("Listo.")
+        sys.exit(0)
     f1 = leer_por_familia_2c()
     acc_2c, _ = leer_resumen_2c()
     con_firma, solo_ext, sin_marca, abl = leer_marcas_2b()
