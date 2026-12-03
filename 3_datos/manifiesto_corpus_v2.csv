@@ -1,0 +1,150 @@
+﻿familia,archivo,extension_original,tipo,fuente,url_procedencia,nombre_genuino,origen_nombre,reescritura_de,placeholders,redaccion_fuente
+AVOSLOCKER,avoslocker.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+AVOSLOCKER,note_pcrisk.txt,.txt,corpus-existente,NapierOne/varios,https://www.pcrisk.com/removal-guides/21388-avoslocker-ransomware,GET_YOUR_FILES_BACK.txt,fuente_de_la_nota,,,
+AVOSLOCKER,note_pcrisk_v2.txt,.txt,corpus-existente,NapierOne/varios,https://www.pcrisk.com/removal-guides/21388-avoslocker-ransomware,,,,,
+BADRABBIT,idr_badrabbit_pantalla_2017.txt,.txt,transcripcion,id-ransomware.blogspot.com | Amigo-A (Andrew Ivanov) | 2017-10-24 | pantalla de bloqueo (no deja archivo) | clave truncada por la FUENTE con ***** | errata de la fuente: 'key#l' con ele minuscula | https://id-ransomware.blogspot.com/2017/10/badrabbit-ransomware.html,https://id-ransomware.blogspot.com/2017/10/badrabbit-ransomware.html,SIN_ARCHIVO,fuente_de_la_nota,,,
+BADRABBIT,idr_badrabbit_readme_2017.txt,.txt,transcripcion,id-ransomware.blogspot.com | Amigo-A (Andrew Ivanov) | 2017-10-24 | nota README.txt (ruta declarada C:\README.txt) | clave truncada por la FUENTE con ***** | https://id-ransomware.blogspot.com/2017/10/badrabbit-ransomware.html,https://id-ransomware.blogspot.com/2017/10/badrabbit-ransomware.html,README.txt,fuente_de_la_nota,,,
+BLACKBASTA,blackbasta1.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+BLACKBASTA,blackbasta2.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+BLACKBASTA,blackbasta3.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+BLACKBASTA,blackbasta4.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+BLACKBASTA,instructions_read_me.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+BLACKCAT,JX34qQm7.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+BLACKCAT,alphv1.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x2
+BLACKCAT,alphv2.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x2
+BLACKCAT,alphv3.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+BLACKMATTER,blackmatter.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+BLACKMATTER,note_pcrisk.txt,.txt,corpus-existente,NapierOne/varios,https://www.pcrisk.com/removal-guides/21449-blackmatter-ransomware,[random_string].README.txt,fuente_de_la_nota,,,
+CERBER,# DECRYPT MY FILES #.html,.html,bruto,lemmou,,# DECRYPT MY FILES #.html,md5_lemmou,,,
+CERBER,# DECRYPT MY FILES #.txt,.txt,bruto,lemmou,,# DECRYPT MY FILES #.txt,md5_lemmou,,,
+CERBER,# DECRYPT_MY_FILES #.html,.html,bruto,lemmou,,# DECRYPT_MY_FILES #.html,md5_lemmou,,,
+CERBER,# DECRYPT_MY_FILES #.txt,.txt,bruto,lemmou,,# DECRYPT_MY_FILES #.txt,md5_lemmou,,,
+CERBER,_READ_THI$_FILE_[]_.txt,.txt,bruto,lemmou,,_READ_THI$_FILE_[]_.txt,md5_lemmou,,,
+CERBER,_READ_THIS_FILE_HBE8_.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x6
+CERBER,_READ_THIS_FILE_[]_.txt,.txt,bruto,lemmou,,_READ_THIS_FILE_[]_.txt,md5_lemmou,,,
+CERBER,_READ_THIS_FILE_[]___7.txt,.txt,bruto,lemmou,,_READ_THIS_FILE_[]_.txt,md5_lemmou,,,
+CERBER,_R_E_A_D___T_H_I_S___[]_.hta,.hta,bruto,lemmou,,_R_E_A_D___T_H_I_S___[]_.hta,md5_lemmou,,,
+CERBER,_R_E_A_D___T_H_I_S___[]_.txt,.txt,bruto,lemmou,,_R_E_A_D___T_H_I_S___[]_.txt,md5_lemmou,,,
+CERBER,cerber.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x9
+CERBER,crbr.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x6
+CERBER,lm_Cerber__HELP_DECRYPT_[]_.hta,.hta,bruto,lemmou,,_HELP_DECRYPT_[]_.hta,md5_lemmou,,,
+CERBER,lm_Cerber__HELP_HELP_HELP_[]_.hta,.hta,bruto,lemmou,,_HELP_HELP_HELP_[]_.hta,md5_lemmou,,,
+CERBER,lm_Cerber__READ_THI$_FILE_[]_.hta,.hta,bruto,lemmou,,_READ_THI$_FILE_[]_.hta,md5_lemmou,,,
+CERBER,lm_Cerber__READ_THIS_FILE_[]_.hta,.hta,bruto,lemmou,,_READ_THIS_FILE_[]_.hta,md5_lemmou,,,
+CERBER,lm_Cerber__[]_README_.hta,.hta,bruto,lemmou,,_[]_README_.hta,md5_lemmou,,,
+CERBER,read-me3.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x2
+CHIMERA,hns_chimera_aleman.txt,.html,transcripcion,Help Net Security | Zeljka Zorz | 2015-11-03 | OCR de captura (render aleman de la nota bilingue) | valores en rojo (dir BTC / monto 2.45267544 / URL mega.nz) recuperados por OCR de vision -- revisar contra imagen antes de citarlos | https://www.helpnetsecurity.com/2015/11/03/chimera-crypto-ransomware-is-hitting-german-companies/,https://www.helpnetsecurity.com/2015/11/03/chimera-crypto-ransomware-is-hitting-german-companies/,,,,,
+CHIMERA,pcrisk_chimera_ingles_autentico.txt,.html,transcripcion,pcrisk | Tomas Meskauskas | guia 9542 | nota original YOUR_FILES_ARE_ENCRYPTED.HTML | https://www.pcrisk.com/removal-guides/9542-chimera-ransomware,https://www.pcrisk.com/removal-guides/9542-chimera-ransomware,SIN_ARCHIVO,fuente_de_la_nota,,,
+CLOP,AAA_READ_AAA.TXT,.txt,bruto,ThreatLabz,,,,,,[snip] x2
+CLOP,Details_Cleo.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x2
+CLOP,clop1.txt,.txt,bruto,ThreatLabz,,,,,,
+CLOP,clop2.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x4
+CONTI,conti1.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x2
+CONTI,conti2.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+CONTI,conti3.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+CONTI,conti4.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+CRYPTOLOCKER,cryptolocker_note1.txt,.txt,corpus-existente,NapierOne/varios | procedencia confirmada 2026-08-20: es el CryptoLocker original 2013 (ventana de bloqueo) verificado por OCR contra id-ransomware.blogspot.com (Amigo-A) coseno 0.986 | https://id-ransomware.blogspot.com/2020/12/cryptolocker.html,https://id-ransomware.blogspot.com/2020/12/cryptolocker.html,SIN_ARCHIVO,fuente_de_la_nota,,,
+CRYPTOLOCKER,pcrisk_cryptolocker_1.txt,.txt,transcripcion,pcrisk | URL verificada 2026-08-23 | https://www.pcrisk.com/removal-guides/7327-cryptolocker,https://www.pcrisk.com/removal-guides/7327-cryptolocker,SIN_ARCHIVO,fuente_de_la_nota,,,
+CUBA,cuba.txt,.txt,bruto,ThreatLabz,,,,,,
+CUBA,pcrisk_cuba_1.txt,.txt,transcripcion,pcrisk | URL verificada 2026-08-23 | https://www.pcrisk.com/removal-guides/16861-cuba-ransomware,https://www.pcrisk.com/removal-guides/16861-cuba-ransomware,!!FAQ for Decryption!!.txt,fuente_de_la_nota,,,
+CUBA,pcrisk_cuba_2.txt,.txt,transcripcion,pcrisk | URL verificada 2026-08-23 | https://www.pcrisk.com/removal-guides/16861-cuba-ransomware,https://www.pcrisk.com/removal-guides/16861-cuba-ransomware,!! READ ME !!.txt,fuente_de_la_nota,,,
+CUBA,pcrisk_cuba_variant2.txt,.txt,corpus-existente,NapierOne/varios,https://www.pcrisk.com/removal-guides/16861-cuba-ransomware,!! READ ME !!.txt,fuente_de_la_nota,,,
+DARKSIDE,darkside.txt,.txt,bruto,ThreatLabz,https://raw.githubusercontent.com/threatlabz/ransomware_notes/main/darkside/darkside.txt (repo: https://github.com/threatlabz/ransomware_notes),,,,,[snip] x1
+DARKSIDE,note_pcrisk_variant.txt,.txt,corpus-existente,NapierOne/varios,https://www.pcrisk.com/removal-guides/18504-darkside-ransomware,README.[victim's_ID].TXT,fuente_de_la_nota,,,
+DARKSIDE,pcrisk_darkside_1.txt,.txt,transcripcion,pcrisk | URL verificada 2026-08-23 | https://www.pcrisk.com/removal-guides/18504-darkside-ransomware,https://www.pcrisk.com/removal-guides/18504-darkside-ransomware,README.[victim's_ID].TXT,fuente_de_la_nota,,,
+DHARMA,FILES ENCRYPTED.txt,.txt,bruto,lemmou,,FILES ENCRYPTED.txt,md5_lemmou,,,
+DHARMA,FILES ENCRYPTED__10.txt,.txt,bruto,lemmou,,FILES ENCRYPTED.txt,md5_lemmou,,,
+DHARMA,FILES ENCRYPTED__12.txt,.txt,bruto,lemmou,,FILES ENCRYPTED.txt,md5_lemmou,,,
+DHARMA,FILES ENCRYPTED__15.txt,.txt,bruto,lemmou,,FILES ENCRYPTED.txt,md5_lemmou,,,
+DHARMA,FILES ENCRYPTED__6.txt,.txt,bruto,lemmou,,FILES ENCRYPTED.txt,md5_lemmou,,,
+DHARMA,FILES ENCRYPTED__8.txt,.txt,bruto,lemmou,,FILES ENCRYPTED.txt,md5_lemmou,,,
+DHARMA,Info.hta,.hta,bruto,lemmou,,Info.hta,md5_lemmou,,,
+DHARMA,Info__11.hta,.hta,bruto,lemmou,,Info.hta,md5_lemmou,,,
+DHARMA,Info__13.hta,.hta,bruto,lemmou,,Info.hta,md5_lemmou,,,
+DHARMA,Info__14.hta,.hta,bruto,lemmou,,Info.hta,md5_lemmou,,,
+DHARMA,Info__16.hta,.hta,bruto,lemmou,,Info.hta,md5_lemmou,,,
+DHARMA,Info__17.hta,.hta,bruto,lemmou,,Info.hta,md5_lemmou,,,
+DHARMA,Info__3.hta,.hta,bruto,lemmou,,Info.hta,md5_lemmou,,,
+DHARMA,Info__5.hta,.hta,bruto,lemmou,,Info.hta,md5_lemmou,,,
+DHARMA,Info__7.hta,.hta,bruto,lemmou,,Info.hta,md5_lemmou,,,
+DHARMA,Info__9.hta,.hta,bruto,lemmou,,Info.hta,md5_lemmou,,,
+DHARMA,RETURN FILES.txt,.txt,bruto,lemmou,,RETURN FILES.txt,md5_lemmou,,,
+DHARMA,dharma.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+DHARMA,info__18.hta,.hta,bruto,lemmou,,info.hta,md5_lemmou,,,
+GANDCRAB,RFNCW-DECRYPT.txt,.txt,bruto,ThreatLabz,,,,,,
+GANDCRAB,[]-DECRYPT.html,.html,bruto,lemmou,,[]-DECRYPT.html,md5_lemmou,,,
+GANDCRAB,[]-DECRYPT.txt,.txt,bruto,lemmou,,[]-DECRYPT.txt,md5_lemmou,,,
+GANDCRAB,[]-DECRYPT__2.txt,.txt,bruto,lemmou,,[]-DECRYPT.txt,md5_lemmou,,,
+GANDCRAB,[]-DECRYPT__4.txt,.txt,bruto,lemmou,,[]-DECRYPT.txt,md5_lemmou,,,
+GANDCRAB,[]-DECRYPT__5.txt,.txt,bruto,lemmou,,[]-DECRYPT.txt,md5_lemmou,,,
+GANDCRAB,[]-DECRYPT__6.txt,.txt,bruto,lemmou,,[]-DECRYPT.txt,md5_lemmou,,,
+GANDCRAB,[]-DECRYPT__7.txt,.txt,bruto,lemmou,,[]-DECRYPT.txt,md5_lemmou,,,
+GANDCRAB,gandcrab.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x3
+HELLOKITTY,[File_Name].README_TO_RESTORE,.readme_to_restore,bruto,ThreatLabz,,,,,,[snip] x2
+HELLOKITTY,pcrisk_hellokitty_1.txt,.txt,transcripcion,pcrisk | URL verificada 2026-08-23 | https://www.pcrisk.com/removal-guides/20115-hellokitty-ransomware,https://www.pcrisk.com/removal-guides/20115-hellokitty-ransomware,read_me_unlock.txt,fuente_de_la_nota,,,
+HELLOKITTY,pcrisk_hellokitty_2.txt,.txt,transcripcion,pcrisk | URL verificada 2026-08-23 | https://www.pcrisk.com/removal-guides/20115-hellokitty-ransomware,https://www.pcrisk.com/removal-guides/20115-hellokitty-ransomware,read_me_ldk.txt,fuente_de_la_nota,,,
+JIGSAW,jigsaw_note1.txt,.txt,corpus-existente,NapierOne/varios,https://www.pcrisk.com/removal-guides/9942-jigsaw-ransomware,SIN_ARCHIVO,fuente_de_la_nota,,[ADDRESS],
+JIGSAW,jigsaw_note2.txt,.txt,corpus-existente,NapierOne/varios,https://www.pcrisk.com/removal-guides/18037-rar-jigsaw-ransomware,SIN_ARCHIVO,fuente_de_la_nota,,,
+JIGSAW,pcrisk_jigsaw_aleman.txt,(ventana),transcripcion,pcrisk | Tomas Meskauskas | variante .AFD Alemania (actualizacion 2016-06-06) | https://www.pcrisk.com/removal-guides/9942-jigsaw-ransomware,https://www.pcrisk.com/removal-guides/9942-jigsaw-ransomware,SIN_ARCHIVO,fuente_de_la_nota,,,
+JIGSAW,pcrisk_jigsaw_frances.txt,(ventana),transcripcion,pcrisk | Tomas Meskauskas | variante Anti-Capitalist Jigsaw .fun Francia | https://www.pcrisk.com/removal-guides/9942-jigsaw-ransomware,https://www.pcrisk.com/removal-guides/9942-jigsaw-ransomware,SIN_ARCHIVO,fuente_de_la_nota,,,
+LOCKBIT,[id].README.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+LOCKBIT,lb30b.txt,.txt,corpus-existente,NapierOne/varios,https://github.com/threatlabz/ransomware_notes/blob/main/lockbit/%5Bid%5D.README.txt,[ID].README.txt,fuente_de_la_nota,"[id].README.txt (mismo texto del corpus, defangueado y TRUNCADO; no parafrasis)",,[snip] x1
+LOCKBIT,lb40.txt,.txt,corpus-existente,NapierOne/varios,https://github.com/ThreatLabz/ransomware_notes/blob/main/lockbit/%5Brand%5D.README.txt,[rand].README.txt,fuente_de_la_nota,,,
+LOCKBIT,lb50.txt,.txt,corpus-existente,NapierOne/varios,https://github.com/ThreatLabz/ransomware_notes/blob/main/lockbit/ReadMeForDecrypt.txt,ReadMeForDecrypt.txt,fuente_de_la_nota,,,
+LOCKBIT,lockbit2.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+LOCKBIT,pcrisk_lockbit_1.txt,.txt,transcripcion,pcrisk | URL verificada 2026-08-23 | https://www.pcrisk.com/removal-guides/16476-lockbit-ransomware,https://www.pcrisk.com/removal-guides/16476-lockbit-ransomware,Restore-My-Files.txt,fuente_de_la_nota,,,
+LOCKBIT,pcrisk_lockbit_2.txt,.txt,transcripcion,pcrisk | URL verificada 2026-08-23 | https://www.pcrisk.com/removal-guides/16476-lockbit-ransomware,https://www.pcrisk.com/removal-guides/16476-lockbit-ransomware,Restore-My-Files.txt,fuente_de_la_nota,,,
+LORENZ,HELP_SECURITY_EVENT.html,.html,bruto,ThreatLabz,,,,,,[snip] x1
+LORENZ,lorenz.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+LORENZ,pcrisk_lorenz_1.txt,.txt,transcripcion,pcrisk | URL verificada 2026-08-23 | https://www.pcrisk.com/removal-guides/21237-lorenz-ransomware,https://www.pcrisk.com/removal-guides/21237-lorenz-ransomware,HELP_SECURITY_EVENT.html,fuente_de_la_nota,,,
+MAZE,DECRYPT-FILES.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x3
+MAZE,idr_maze_chacha_2019.txt,.html,transcripcion,id-ransomware.blogspot.com | Amigo-A (Andrew Ivanov) | 2019-05-13 | nota DECRYPT-FILES.html etapa ChaCha (0010 SYSTEM FAILURE 0010) | base64 truncado en la fuente con *** | https://id-ransomware.blogspot.com/2019/05/chacha-ransomware.html,https://id-ransomware.blogspot.com/2019/05/chacha-ransomware.html,DECRYPT-FILES.html,fuente_de_la_nota,,,
+MAZE,malware_notes_maze.txt,.txt,corpus-existente,NapierOne/varios,https://www.pcrisk.com/removal-guides/16145-maze-2019-ransomware,DECRYPT-FILES.txt,fuente_de_la_nota,MAZE/DECRYPT-FILES.txt (mismo directorio del corpus),,
+MAZE,pcrisk_maze_1.txt,.txt,transcripcion,pcrisk | URL verificada 2026-08-23 | https://www.pcrisk.com/removal-guides/15133-maze-ransomware,https://www.pcrisk.com/removal-guides/15133-maze-ransomware,DECRYPT-FILES.html,fuente_de_la_nota,,,
+MAZE,pcrisk_maze_wallpaper.txt,(fondo de escritorio),transcripcion,pcrisk | Tomas Meskauskas | guia 16145 Maze 2019 | mensaje del wallpaper | https://www.pcrisk.com/removal-guides/16145-maze-2019-ransomware,https://www.pcrisk.com/removal-guides/16145-maze-2019-ransomware,SIN_ARCHIVO,fuente_de_la_nota,,,
+MEDUZALOCKER,HOW_TO_RECOVER_DATA.html,.html,bruto,ThreatLabz,,,,,,[snip] x1
+MEDUZALOCKER,note_pcrisk.txt,.txt,corpus-existente,NapierOne/varios,https://www.pcrisk.com/removal-guides/16113-medusalocker-ransomware,HOW_TO_RECOVER_DATA.html,fuente_de_la_nota,,,
+MEDUZALOCKER,pcrisk_medusalocker_chip.txt,.html,transcripcion,pcrisk | Tomas Meskauskas | 2026-05-12 | https://www.pcrisk.com/removal-guides/34945-chip-medusalocker-ransomware,https://www.pcrisk.com/removal-guides/34945,Recovery_README.html,fuente_de_la_nota,,,
+MEDUZALOCKER,pcrisk_medusalocker_rapid.txt,.html,transcripcion,pcrisk | Tomas Meskauskas | 2024-03-28 | https://www.pcrisk.com/removal-guides/28682-rapid-medusalocker-ransomware,https://www.pcrisk.com/removal-guides/28682,How_to_back_files.html,fuente_de_la_nota,,,
+NETWALKER,netwalker.txt,.txt,bruto,ThreatLabz,https://raw.githubusercontent.com/threatlabz/ransomware_notes/main/netwalker/netwalker.txt (repo: https://github.com/threatlabz/ransomware_notes),,,,,[snip] x1
+NETWALKER,note_pcrisk.txt,.txt,corpus-existente,NapierOne/varios,https://www.pcrisk.com/removal-guides/17729-netwalker-ransomware,[random-string]-Readme.txt,fuente_de_la_nota,,,
+NETWALKER,pcrisk_netwalker_2.txt,.txt,transcripcion,pcrisk | URL verificada 2026-08-23 | https://www.pcrisk.com/removal-guides/17729-netwalker-ransomware,https://www.pcrisk.com/removal-guides/17729-netwalker-ransomware,,,,,
+NOTPETYA,idr_notpetya_readme_var2_2017.txt,.TXT,transcripcion,"id-ransomware.blogspot.com | Amigo-A (Andrew Ivanov) | 2017-06-27 | README.TXT 'otro variante' | BTC, correo y clave redactados por la FUENTE (***** / ***) | errata de la fuente: 'tine' por 'time' | https://id-ransomware.blogspot.com/2017/06/petya-nsa-ee-ransomware.html",https://id-ransomware.blogspot.com/2017/06/petya-nsa-ee-ransomware.html,README.TXT,fuente_de_la_nota,,,
+NOTPETYA,notpetya_note1.txt,.txt,corpus-existente,NapierOne/varios,https://id-ransomware.blogspot.com/2017/06/petya-nsa-ee-ransomware.html,SIN_ARCHIVO,fuente_de_la_nota,,[UNIQUE_KEY_PLACEHOLDER],
+PHOBOS,note_pcrisk_hta.txt,.txt,corpus-existente,NapierOne/varios,https://www.pcrisk.com/removal-guides/14258-phobos-ransomware,info.hta,fuente_de_la_nota,,,
+PHOBOS,note_pcrisk_txt.txt,.txt,corpus-existente,NapierOne/varios,https://www.pcrisk.com/removal-guides/14258-phobos-ransomware,info.txt,fuente_de_la_nota,,,
+PHOBOS,pcrisk_phobos_1.txt,.txt,transcripcion,pcrisk | URL verificada 2026-08-23 | https://www.pcrisk.com/removal-guides/14258-phobos-ransomware,https://www.pcrisk.com/removal-guides/14258-phobos-ransomware,info.hta,fuente_de_la_nota,,,
+PHOBOS,phobos.txt,.txt,bruto,ThreatLabz,,,,,,
+RANSOMEXX,!_WHATS_HAPPENED_!.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+RANSOMEXX,!_WHY_FILES_ARE_ENCRYPTED_!.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x2
+RANSOMEXX,notext.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+RANSOMEXX,ransomexx1.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x2
+RANSOMEXX,ransomexx2.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+RYUK,idr_ryuk_balance_2019.txt,.html,transcripcion,id-ransomware.blogspot.com | Amigo-A (Andrew Ivanov) | variante corta mid-2019 | OCR de captura RyukReadMe.html nota corta que termina en balance of shadow universe | correos del sample 2019-06-19 verbatim | https://id-ransomware.blogspot.com/2018/08/ryuk-ransomware.html,https://id-ransomware.blogspot.com/2018/08/ryuk-ransomware.html,RyukReadMe.html,fuente_de_la_nota,,,
+RYUK,idr_ryuk_portal_2021.txt,.html,transcripcion,id-ransomware.blogspot.com | Amigo-A (Andrew Ivanov) | 2021-01-10 | OCR de captura RyukReadMe.html variante portal Tor con registro | .onion de contacto verbatim (no lleva al payload) contrasena tachada en la fuente | https://id-ransomware.blogspot.com/2018/08/ryuk-ransomware.html,https://id-ransomware.blogspot.com/2018/08/ryuk-ransomware.html,RyukReadMe.html,fuente_de_la_nota,,,
+RYUK,note_pcrisk.txt,.txt,corpus-existente,NapierOne/varios,https://id-ransomware.blogspot.com/2018/08/ryuk-ransomware.html,RyukReadMe.txt,fuente_de_la_nota,,,
+RYUK,note_variant_email.txt,.txt,corpus-existente,NapierOne/varios,https://id-ransomware.blogspot.com/2018/08/ryuk-ransomware.html,RyukReadMe.txt,heredado_de_note_pcrisk (texto TRUNCADO: le falta la 1a linea),RYUK/note_pcrisk.txt (y RYUK/ryuk.txt),,
+RYUK,pcrisk_ryuk_1.txt,.txt,transcripcion,pcrisk | URL verificada 2026-08-23 | https://www.pcrisk.com/removal-guides/13394-ryuk-ransomware,https://www.pcrisk.com/removal-guides/13394-ryuk-ransomware,RyukReadMe.txt,fuente_de_la_nota,,,
+RYUK,ryuk.txt,.txt,bruto,ThreatLabz,,,,,,
+SODINOKIBI,revil1.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+SODINOKIBI,revil2.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+SODINOKIBI,revil3.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
+SUNCRYPT,note_pcrisk.txt,.txt,corpus-existente,NapierOne/varios,https://www.pcrisk.com/removal-guides/18646-suncrypt-ransomware,YOUR_FILES_ARE_ENCRYPTED.HTML,fuente_de_la_nota,,,
+SUNCRYPT,suncrypt.html,.html,bruto,ThreatLabz,https://github.com/ThreatLabz/ransomware_notes/blob/main/suncrypt/suncrypt.html,YOUR_FILES_ARE_ENCRYPTED.HTML,fuente_de_la_nota,,,[snip] x1
+TESLACRYPT,HOWTO_RESTORE_FILES.txt,.txt,bruto,lemmou,,HOWTO_RESTORE_FILES.txt,md5_lemmou,,,
+TESLACRYPT,Howto_RESTORE_FILES.html,.html,bruto,lemmou,,Howto_RESTORE_FILES.html,md5_lemmou,,,
+TESLACRYPT,RECOVER+[].htm,.htm,bruto,lemmou,,RECOVER+[].htm,md5_lemmou,,,
+TESLACRYPT,RECOVER+[].txt,.txt,bruto,lemmou,,RECOVER+[].txt,md5_lemmou,,,
+TESLACRYPT,Recovery.html,.html,bruto,lemmou,,Recovery.html,md5_lemmou,,,
+TESLACRYPT,Recovery.txt,.txt,bruto,lemmou,,Recovery.txt,md5_lemmou,,,
+TESLACRYPT,[].htm,.htm,bruto,lemmou,,[].htm,md5_lemmou,,,
+TESLACRYPT,[].txt,.txt,bruto,lemmou,,[].txt,md5_lemmou,,,
+TESLACRYPT,teslacrypt.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x8
+WANNACRY,idr_wannacry_qa_2017.txt,.txt,transcripcion,id-ransomware.blogspot.com | Amigo-A (Andrew Ivanov) | 2017-03 | variante WannaCry original de marzo 2017 formato Q&A con !WannaDecryptor!.exe | URL de descarga de payload REDACTADA (placeholder) | https://id-ransomware.blogspot.com/2017/03/wannacry-ransomware.html,https://id-ransomware.blogspot.com/2017/03/wannacry-ransomware.html,!Please Read Me!.txt,fuente_de_la_nota,,,
+WANNACRY,idr_wannacry_screenlock_2017.txt,.txt,transcripcion,id-ransomware.blogspot.com | Amigo-A (Andrew Ivanov) | 2017-03 | mensaje de pantalla de respaldo cuando no se ve la ventana Wanna Decryptor | URL de descarga de payload REDACTADA (placeholder) | https://id-ransomware.blogspot.com/2017/03/wannacry-ransomware.html,https://id-ransomware.blogspot.com/2017/03/wannacry-ransomware.html,SIN_ARCHIVO,fuente_de_la_nota,,,
+WANNACRY,wannacry_note1.txt,.txt,corpus-existente,NapierOne/varios,https://id-ransomware.blogspot.com/2017/05/wanacrypt0r-20-ransomware.html,SIN_ARCHIVO,fuente_de_la_nota,,,
+WANNACRY,wannacry_note2.txt,.txt,corpus-existente,NapierOne/varios,https://id-ransomware.blogspot.com/2017/05/wanacrypt0r-20-ransomware.html,SIN_ARCHIVO,fuente_de_la_nota,,,
+WASTEDLOCKER,note_pcrisk.txt,.txt,corpus-existente,NapierOne/varios,https://www.pcrisk.com/removal-guides/18227-wastedlocker-ransomware,,,WASTEDLOCKER/note_pcrisk_bba.txt,,
+WASTEDLOCKER,note_pcrisk_bba.txt,.txt,corpus-existente,NapierOne/varios,https://www.pcrisk.com/removal-guides/18227-wastedlocker-ransomware,[nombre_original].bbawasted_info,fuente_de_la_nota,,,
+WASTEDLOCKER,note_pcrisk_rlh.txt,.txt,corpus-existente,NapierOne/varios,https://www.pcrisk.com/removal-guides/18227-wastedlocker-ransomware,[nombre_original].rlhwasted_info,fuente_de_la_nota,,,
+WASTEDLOCKER,wastedlocker.txt,.txt,bruto,ThreatLabz,,,,,,[snip] x1
