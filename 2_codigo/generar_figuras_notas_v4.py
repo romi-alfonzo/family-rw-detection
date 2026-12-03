@@ -147,12 +147,12 @@ def figura_curva(carpeta=IMG, eje_en_los_dos=False, textos_defensa=False):
     ejes_x = {a: "Tope de material por familia", b: "Tope de material por familia"}
     if textos_defensa:
         paneles = [
-            (a, [("P1", "plantillas", "P1: la plantilla pudo verse", AZUL),
-                 ("P2ret", "plantillas", "P2 con retención: plantilla nunca vista", NARANJA)],
-             "(a) ¿Ayuda haber visto la plantilla?"),
-            (b, [("P2ret", "plantillas", "Por plantillas: cada una, un texto distinto", NARANJA),
-                 ("P2ret", "notas", "Por notas: pueden repetir un texto", AZUL)],
-             "(b) Plantilla nunca vista: ¿contar plantillas o notas?"),
+            (a, [("P1", "plantillas", "P1: la plantilla de prueba puede estar en el entrenamiento", AZUL),
+                 ("P2ret", "plantillas", "P2: la plantilla de prueba nunca está en el entrenamiento", NARANJA)],
+             "(a) Macro-F1 según las plantillas por familia, P1 frente a P2"),
+            (b, [("P2ret", "plantillas", "Contando plantillas distintas", NARANJA),
+                 ("P2ret", "notas", "Contando notas (varias pueden ser de la misma plantilla)", AZUL)],
+             "(b) Bajo P2: contar plantillas distintas o contar notas"),
         ]
         ejes_x = {a: "Plantillas distintas por familia al entrenar", b: "Plantillas o notas por familia al entrenar"}
     for eje, curvas, titulo in paneles:
@@ -170,7 +170,7 @@ def figura_curva(carpeta=IMG, eje_en_los_dos=False, textos_defensa=False):
         estilo(eje)
         eje.grid(axis="y", color="#e3e3e3", linewidth=0.6)
         if textos_defensa:
-            eje.plot([], [], color=GRIS, linewidth=1, linestyle=(0, (3, 3)), label="Punteada: con todo el material")
+            eje.plot([], [], color=GRIS, linewidth=1, linestyle=(0, (3, 3)), label="Punteada: entrenando con todas las notas")
         eje.legend(fontsize=8, frameon=False, loc="lower right")
     for eje in (a, b) if eje_en_los_dos else (a,):
         eje.set_ylabel("Macro-F1 (media e IC 95 %)", fontsize=9)
