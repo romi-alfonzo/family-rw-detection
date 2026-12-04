@@ -147,14 +147,14 @@ def figura_curva(carpeta=IMG, eje_en_los_dos=False, textos_defensa=False):
     ejes_x = {a: "Tope de material por familia", b: "Tope de material por familia"}
     if textos_defensa:
         paneles = [
-            (a, [("P1", "plantillas", "P1: la plantilla de prueba puede estar en el entrenamiento", AZUL),
-                 ("P2ret", "plantillas", "P2: la plantilla de prueba nunca está en el entrenamiento", NARANJA)],
-             "(a) Macro-F1 según las plantillas por familia, P1 frente a P2"),
-            (b, [("P2ret", "plantillas", "Contando plantillas distintas", NARANJA),
-                 ("P2ret", "notas", "Contando notas (varias pueden ser de la misma plantilla)", AZUL)],
-             "(b) Bajo P2: contar plantillas distintas o contar notas"),
+            (a, [("P1", "plantillas", "P1: prueba con plantillas que el modelo pudo ver", AZUL),
+                 ("P2ret", "plantillas", "P2: prueba con plantillas nunca vistas", NARANJA)],
+             "(a) Resultado según cuántas plantillas ve el modelo"),
+            (b, [("P2ret", "plantillas", "Agregando plantillas distintas", NARANJA),
+                 ("P2ret", "notas", "Agregando notas, aunque sean copias de una plantilla", AZUL)],
+             "(b) ¿Sirve agregar más notas? Bajo P2, plantillas nunca vistas"),
         ]
-        ejes_x = {a: "Plantillas distintas por familia al entrenar", b: "Plantillas o notas por familia al entrenar"}
+        ejes_x = {a: "Plantillas distintas de cada familia usadas para entrenar", b: "Plantillas o notas de cada familia usadas para entrenar"}
     for eje, curvas, titulo in paneles:
         for protocolo, unidad, nombre, color in curvas:
             puntos, (mt, ict) = serie(protocolo, unidad)
@@ -170,7 +170,7 @@ def figura_curva(carpeta=IMG, eje_en_los_dos=False, textos_defensa=False):
         estilo(eje)
         eje.grid(axis="y", color="#e3e3e3", linewidth=0.6)
         if textos_defensa:
-            eje.plot([], [], color=GRIS, linewidth=1, linestyle=(0, (3, 3)), label="Punteada: entrenando con todas las notas")
+            eje.plot([], [], color=GRIS, linewidth=1, linestyle=(0, (3, 3)), label="Línea punteada: resultado al entrenar con todas las notas")
         eje.legend(fontsize=8, frameon=False, loc="lower right")
     for eje in (a, b) if eje_en_los_dos else (a,):
         eje.set_ylabel("Macro-F1 (media e IC 95 %)", fontsize=9)
