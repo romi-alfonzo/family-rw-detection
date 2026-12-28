@@ -18,6 +18,8 @@ Opción --eje-en-los-dos (30-11-2026, para la diapositiva de la defensa, a pedid
 curva muestra también los valores y el título del eje y, que comparte con el (a).
 Opción --textos-defensa (30-11-2026, también a pedido de Romina, para que «se distinga lo que es cada gráfico»):
 títulos, leyendas y ejes x que dicen qué compara cada panel, y una entrada para la línea punteada.
+Opción --solo-plantillas (28-12-2026, para la diapositiva de la presentación pública): con --textos-defensa, solo el
+panel (a), apaisado, y en la leyenda sin los nombres P1 y P2; genera fig_curva_plantillas_sola.png.
 Opción --familias-apaisada (02-12-2026): genera solo fig_f1_familias_cascada_apaisada.png, el F1 por familia apaisado y
 con letra grande, para la diapositiva de la defensa.
 Sin opciones, las figuras salen idénticas a las de la tesis.
@@ -123,7 +125,7 @@ def media_ic(valores):
     return m, 1.96 * sd / math.sqrt(n)
 
 
-def figura_curva(carpeta=IMG, eje_en_los_dos=False, textos_defensa=False):
+def figura_curva(carpeta=IMG, eje_en_los_dos=False, textos_defensa=False, solo_plantillas=False):
     datos = defaultdict(list)
     for f in csv.DictReader(open(RES / "resultados_curva_149" / "b1_curva_por_repeticion.csv", encoding="utf-8")):
         if f["curva"] == "30fam":
@@ -139,7 +141,11 @@ def figura_curva(carpeta=IMG, eje_en_los_dos=False, textos_defensa=False):
     paso = dict((k, m) for k, m, _ in p2r)
     assert round(paso[3] - paso[2], 3) == 0.015, paso
 
-    fig, (a, b) = plt.subplots(1, 2, figsize=(10.2, 3.6), sharey=True)
+    if solo_plantillas:
+        fig, a = plt.subplots(1, 1, figsize=(10.2, 3.6))
+        b = None
+    else:
+        fig, (a, b) = plt.subplots(1, 2, figsize=(10.2, 3.6), sharey=True)
     paneles = [
         (a, [("P1", "plantillas", "P1", AZUL), ("P2ret", "plantillas", "P2 con retención", NARANJA)], "(a) Tope por plantillas distintas"),
         (b, [("P2ret", "plantillas", "Tope por plantillas", NARANJA), ("P2ret", "notas", "Tope por notas", AZUL)], "(b) P2 con retención: plantillas o notas"),
@@ -155,6 +161,10 @@ def figura_curva(carpeta=IMG, eje_en_los_dos=False, textos_defensa=False):
              "(b) ¿Sirve agregar más notas? Bajo P2, plantillas nunca vistas"),
         ]
         ejes_x = {a: "Plantillas distintas de cada familia usadas para entrenar", b: "Plantillas o notas de cada familia usadas para entrenar"}
+    if solo_plantillas:
+        paneles = [(a, [("P1", "plantillas", "Prueba con plantillas que el modelo pudo ver", AZUL),
+                        ("P2ret", "plantillas", "Prueba con plantillas nunca vistas", NARANJA)],
+                     "Resultado según cuántas plantillas ve el modelo")]
     for eje, curvas, titulo in paneles:
         for protocolo, unidad, nombre, color in curvas:
             puntos, (mt, ict) = serie(protocolo, unidad)
@@ -172,11 +182,11 @@ def figura_curva(carpeta=IMG, eje_en_los_dos=False, textos_defensa=False):
         if textos_defensa:
             eje.plot([], [], color=GRIS, linewidth=1, linestyle=(0, (3, 3)), label="Línea punteada: resultado al entrenar con todas las notas")
         eje.legend(fontsize=8, frameon=False, loc="lower right")
-    for eje in (a, b) if eje_en_los_dos else (a,):
+    for eje in (a, b) if (eje_en_los_dos and b is not None) else (a,):
         eje.set_ylabel("Macro-F1 (media e IC 95 %)", fontsize=9)
         eje.tick_params(labelleft=True)
     fig.tight_layout()
-    salida = carpeta / "fig_curva_plantillas.png"
+    salida = carpeta / ("fig_curva_plantillas_sola.png" if solo_plantillas else "fig_curva_plantillas.png")
     fig.savefig(salida, dpi=300)
     plt.close(fig)
     print("figura:", salida)
@@ -188,6 +198,9 @@ if __name__ == "__main__":
     posicionales = [x for x in sys.argv[1:] if not x.startswith("--")]
     carpeta = Path(posicionales[0]) if posicionales else IMG
     carpeta.mkdir(parents=True, exist_ok=True)
+    if "--solo-plantillas" in sys.argv[1:]:
+        figura_curva(carpeta, False, True, solo_plantillas=True)
+        sys.exit(0)
     if "--familias-apaisada" in sys.argv[1:]:
         figura_familias_apaisada(carpeta)
         sys.exit(0)
